@@ -1,0 +1,16 @@
+{
+  "name": "Saurav Bhand",
+  "short_name": "Saurav Bhand",
+  "description": "Personal website and project portfolio of Saurav Bhand — Physics Undergraduate, Entrepreneur & Builder.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

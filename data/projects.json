@@ -1,0 +1,62 @@
+[
+  {
+    "id": "medvoice",
+    "title": "MedVoice",
+    "category": "AI",
+    "status": "Featured Build",
+    "year": "2025",
+    "featured": true,
+    "summary": "An AI-based product focused on voice-first workflows in healthcare — born out of testing whether modern speech and language models could remove friction from real-world clinical and communication tasks.",
+    "tech": ["AI", "Voice Workflows", "JavaScript", "Product Design"],
+    "image": "assets/images/project-medvoice.jpg",
+    "imageAlt": "MedVoice AI voice intelligence visual by Saurav Bhand",
+    "liveUrl": "",
+    "repoUrl": "",
+    "note": "Highlighted in Saurav Bhand's LinkedIn portfolio"
+  },
+  {
+    "id": "onewedev-builds",
+    "title": "OneWeDev Web Archive",
+    "category": "Ventures",
+    "status": "Shipped",
+    "year": "2024–2025",
+    "featured": false,
+    "summary": "A collection of web development solutions, digital storefronts, and client experiments launched under OneWeDev — exploring practical business models alongside engineering execution.",
+    "tech": ["Web Apps", "JavaScript", "SEO", "Client Delivery"],
+    "image": "",
+    "monogram": "OWD",
+    "liveUrl": "https://www.linkedin.com/in/saurav-bhand",
+    "repoUrl": "",
+    "note": "Founder · Shrirampur, Maharashtra"
+  },
+  {
+    "id": "elevate-ugc-network",
+    "title": "Elevate Media Portfolio",
+    "category": "Ventures",
+    "status": "Live",
+    "year": "2025–Present",
+    "featured": false,
+    "summary": "Content production, creator systems, and UGC campaigns built through Elevate — combining narrative clarity, distribution strategy, and measurable digital marketing execution.",
+    "tech": ["Content Systems", "UGC", "Digital Marketing", "Growth"],
+    "image": "assets/images/venture-elevate.jpg",
+    "imageAlt": "Elevate Media dark editorial studio visual",
+    "liveUrl": "https://www.instagram.com/elevate.ugcnetwork/",
+    "repoUrl": "",
+    "note": "Managing Partner · Elevate"
+  },
+  {
+    "id": "saurav-substack",
+    "title": "Notes & Essays on Substack",
+    "category": "Experiments",
+    "status": "Ongoing",
+    "year": "2026",
+    "featured": false,
+    "summary": "Long-form thinking at the intersection of physics, artificial intelligence, entrepreneurship, and the lessons learned while testing ideas in the real world.",
+    "tech": ["Writing", "Physics", "AI", "Startups"],
+    "image": "assets/images/venture-physics.jpg",
+    "imageAlt": "Refracted light through glass prism symbolizing science and writing",
+    "liveUrl": "https://sauravbhand.substack.com/",
+    "repoUrl": "",
+    "note": "Published on Substack"
+  }
+]
